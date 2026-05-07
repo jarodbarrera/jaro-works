@@ -1,0 +1,136 @@
+/* Design System Console — starter tokens
+   Edit values in DSC. Save writes back to this file. */
+
+:root {
+  /* Typography — Font Families */
+  --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Iowan Old Style", Georgia, serif;
+
+  /* Typography — Font Sizes */
+  --fs-hero: 36px;
+  --fs-stat: 28px;
+  --fs-title: 22px;
+  --fs-heading: 18px;
+  --fs-lg: 16px;
+  --fs-md: 15px;
+  --fs-body: 14px;
+  --fs-label: 13px;
+  --fs-sm: 12px;
+  --fs-xs: 11px;
+
+  /* Typography — Font Weights */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* Typography — Line Heights */
+  --lh-tight: 1;
+  --lh-compact: 1.2;
+  --lh-snug: 1.3;
+  --lh-normal: 1.4;
+  --lh-relaxed: 1.5;
+
+  /* Typography — Letter Spacing */
+  --ls-normal: normal;
+  --ls-slight: 0.02em;
+  --ls-wide: 0.04em;
+
+  /* Colors — Neutral */
+  --n0: #ffffff;
+  --n25: #fbfcfd;
+  --n50: #f7f8fa;
+  --n100: #eef0f4;
+  --n200: #d8dde3;
+  --n300: #b6becb;
+  --n400: #8a93a3;
+  --n500: #5a6577;
+  --n600: #3f4859;
+  --n700: #2c3340;
+  --n800: #1d222b;
+  --n900: #0c0e13;
+  --n950: #060709;
+
+  /* Colors — Brand */
+  --b50: #e8efff;
+  --b100: #c5d5ff;
+  --b200: #97b3ff;
+  --b300: #6589f5;
+  --b400: #45E860;
+  --b500: #2945c4;
+  --b600: #1c33a0;
+  --b700: #14267c;
+  --b800: #0c1858;
+
+  /* Colors — Success */
+  --g50: #e7f7ee;
+  --g100: #c0e9d2;
+  --g200: #80c99c;
+  --g300: #57a877;
+  --g400: #2e8a55;
+  --g500: #226d42;
+  --g600: #18512f;
+
+  /* Colors — Warning */
+  --y50: #fbf5db;
+  --y100: #f5e6a4;
+  --y200: #efce6f;
+  --y300: #d8a843;
+  --y400: #b88a14;
+  --y500: #8a6610;
+  --y600: #5e460a;
+
+  /* Colors — Danger */
+  --r50: #fbe5e5;
+  --r100: #f5b6b8;
+  --r200: #e9888c;
+  --r300: #d86065;
+  --r400: #c83a3f;
+  --r500: #9e2a2e;
+  --r600: #6e1d20;
+
+  /* Colors — Purple */
+  --p50: #eae6ff;
+  --p100: #d4cdf0;
+  --p200: #998dd9;
+  --p300: #7f70cc;
+  --p400: #6554c0;
+  --p500: #4d3e99;
+  --p600: #352970;
+
+  /* Colors — Teal */
+  --t50: #e6fcff;
+  --t100: #b3f0f7;
+  --t200: #00b8d9;
+  --t300: #00aecc;
+  --t400: #00a3bf;
+  --t500: #007a8e;
+  --t600: #005966;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 48px;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius: 10px;
+
+  /* Surfaces */
+  --surface-glass: rgba(255, 255, 255, 0.85);
+  --surface-solid: var(--n0);
+  --surface-border: var(--n200);
+  --surface-muted: var(--n50);
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgba(15, 19, 28, 0.04), 0 2px 8px rgba(15, 19, 28, 0.06);
+  --shadow-overlay: 0 4px 12px rgba(15, 19, 28, 0.08), 0 12px 32px rgba(15, 19, 28, 0.12);
+  --shadow-modal: 0 16px 48px rgba(15, 19, 28, 0.18);
+}

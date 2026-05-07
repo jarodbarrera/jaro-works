@@ -1,0 +1,136 @@
+/* Design System Console — jaro.works tokens
+   Edit values in DSC. Save writes back to this file. */
+
+:root {
+  /* Typography — Font Families */
+  --font-ui: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Outfit', 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  /* Typography — Font Sizes */
+  --fs-hero: 36px;
+  --fs-stat: 28px;
+  --fs-title: 22px;
+  --fs-heading: 18px;
+  --fs-lg: 16px;
+  --fs-md: 15px;
+  --fs-body: 14px;
+  --fs-label: 13px;
+  --fs-sm: 12px;
+  --fs-xs: 11px;
+
+  /* Typography — Font Weights */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* Typography — Line Heights */
+  --lh-tight: 1;
+  --lh-compact: 1.2;
+  --lh-snug: 1.3;
+  --lh-normal: 1.4;
+  --lh-relaxed: 1.5;
+
+  /* Typography — Letter Spacing */
+  --ls-normal: normal;
+  --ls-slight: 0.02em;
+  --ls-wide: 0.04em;
+
+  /* Colors — Neutral (silver-white ramp) */
+  --n0: #ffffff;
+  --n25: #fafbfc;
+  --n50: #f5f6f8;
+  --n100: #eef0f4;
+  --n200: #9ca0aa;
+  --n300: #7d828e;
+  --n400: #5a5d66;
+  --n500: #3e4049;
+  --n600: #2e3038;
+  --n700: #25272e;
+  --n800: #1e1e24;
+  --n900: #111115;
+  --n950: #09090b;
+
+  /* Colors — Brand (playful blue) */
+  --b50: #eef3fe;
+  --b100: #d0deff;
+  --b200: #b1c9ff;
+  --b300: #82a5f8;
+  --b400: #4f7df5;
+  --b500: #3d6be0;
+  --b600: #2b52b5;
+  --b700: #1e3a8a;
+  --b800: #172a6b;
+
+  /* Colors — Success (teal-green) */
+  --g50: #eefbf9;
+  --g100: #ccfbf1;
+  --g200: #99f6e4;
+  --g300: #5eead4;
+  --g400: #14b8a6;
+  --g500: #0d9488;
+  --g600: #0f766e;
+
+  /* Colors — Warning (vibrant orange) */
+  --y50: #fff5eb;
+  --y100: #ffedd5;
+  --y200: #fed7aa;
+  --y300: #fdba74;
+  --y400: #f97316;
+  --y500: #ea580c;
+  --y600: #c2410c;
+
+  /* Colors — Danger (coral red) */
+  --r50: #fef2f2;
+  --r100: #fee2e2;
+  --r200: #fecaca;
+  --r300: #fca5a5;
+  --r400: #f87171;
+  --r500: #ef4444;
+  --r600: #dc2626;
+
+  /* Colors — Purple (vivid violet) */
+  --p50: #f3efff;
+  --p100: #ede9fe;
+  --p200: #ddd6fe;
+  --p300: #c4b5fd;
+  --p400: #8b5cf6;
+  --p500: #7c3aed;
+  --p600: #6d28d9;
+
+  /* Colors — Teal */
+  --t50: #eefbf9;
+  --t100: #ccfbf1;
+  --t200: #99f6e4;
+  --t300: #5eead4;
+  --t400: #14b8a6;
+  --t500: #0d9488;
+  --t600: #0f766e;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 48px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius: 12px;
+
+  /* Surfaces */
+  --surface-glass: rgba(255, 255, 255, 0.85);
+  --surface-solid: #ffffff;
+  --surface-border: #dfe2e8;
+  --surface-muted: var(--n50);
+
+  /* Shadows */
+  --shadow-card: 0 1px 3px rgba(30, 30, 36, 0.04);
+  --shadow-overlay: 0 4px 16px rgba(30, 30, 36, 0.06);
+  --shadow-modal: 0 12px 40px rgba(30, 30, 36, 0.09);
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <rect x="4" y="8" width="22" height="22" rx="7" fill="#4f7df5"/>
+  <rect x="14" y="4" width="22" height="22" rx="7" fill="#f97316" opacity=".85"/>
+  <text x="24" y="22" text-anchor="middle" font-family="Outfit, Inter, sans-serif" font-weight="800" font-size="16" fill="#fff">j</text>
+</svg>

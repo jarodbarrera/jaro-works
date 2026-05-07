@@ -1,0 +1,18 @@
+{
+  "name": "jaro-works",
+  "files": [
+    {
+      "path": "src/app/tokens.css",
+      "format": "css"
+    }
+  ],
+  "families": {
+    "n": "Neutral",
+    "b": "Brand",
+    "g": "Success",
+    "y": "Warning",
+    "r": "Danger",
+    "p": "Purple",
+    "t": "Teal"
+  }
+}
