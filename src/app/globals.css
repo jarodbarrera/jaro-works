@@ -178,7 +178,7 @@ ul, ol { list-style: none; }
    Hero
    ═══════════════════════════════════════════ */
 .hero {
-  padding: 130px 0 80px; position: relative; overflow: hidden;
+  padding: 40px 0 60px; position: relative; overflow: hidden;
   background: transparent;
 }
 .hero__grid {
@@ -410,8 +410,23 @@ ul, ol { list-style: none; }
 .cta__shape {
   position: absolute; border-radius: 50%; pointer-events: none; z-index: 1;
 }
-.cta__shape--1 { width: 200px; height: 200px; top: -70px; right: -50px; background: rgba(255,255,255,.85); }
-.cta__shape--2 { width: 120px; height: 120px; bottom: -30px; left: -20px; background: rgba(255,255,255,.85); }
+.cta__shape--1 { width: 200px; height: 200px; top: -70px; right: -50px; background: #1e3a8a; }
+.cta__shape--2 {
+  width: 120px; height: 120px; bottom: -30px; left: -20px; background: #22c55e;
+}
+.cta__shape--2::before {
+  content: ''; position: absolute;
+  top: -30px; left: -30px;
+  width: 180px; height: 180px;
+  border-radius: 50%;
+  background: 
+    linear-gradient(105deg, transparent 48.5%, #22c55e 48.5%, #22c55e 51.5%, transparent 51.5%),
+    linear-gradient(135deg, transparent 48.5%, #22c55e 48.5%, #22c55e 51.5%, transparent 51.5%),
+    linear-gradient(165deg, transparent 48.5%, #22c55e 48.5%, #22c55e 51.5%, transparent 51.5%);
+  -webkit-mask: radial-gradient(circle, transparent 65px, black 66px, black 85px, transparent 86px);
+  mask: radial-gradient(circle, transparent 65px, black 66px, black 85px, transparent 86px);
+  clip-path: polygon(50% 0, 100% 0, 100% 50%, 50% 50%);
+}
 .cta__shape--3 {
   width: 60px; height: 60px; top: 30px; left: 5%;
   background: var(--orange); opacity: .85;

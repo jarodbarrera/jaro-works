@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useRef } from 'react';
+import LogoMark from '@/components/LogoMark';
 
 function useReveal() {
   const ref = useRef(null);
@@ -34,16 +35,6 @@ export default function Page() {
 }
 
 /* ── Logo SVG (abstract mark — not avatar) ── */
-function LogoMark() {
-  return (
-    <svg width="24" height="24" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-      {/* Two overlapping rounded shapes */}
-      <rect x="4" y="8" width="22" height="22" rx="7" fill="#4f7df5" />
-      <rect x="14" y="4" width="22" height="22" rx="7" fill="#f97316" opacity=".85" />
-      <text x="24" y="22" textAnchor="middle" fontFamily="Outfit, Inter, sans-serif" fontWeight="800" fontSize="16" fill="#fff">j</text>
-    </svg>
-  );
-}
 
 /* ── Liquid Glass Pill Nav ─────────────────── */
 function PillNav() {
@@ -168,7 +159,7 @@ function Features() {
 const STEPS = [
   { title: 'Brief your agent', desc: 'Share your background, key projects, and career goals. Your agent drafts a complete portfolio tailored to you.' },
   { title: 'Review and deploy', desc: 'Preview the generated site, request any adjustments via chat, and publish with one click.' },
-  { title: 'Ship and sync', desc: 'Whenever you build something new, just drop a link. Your agent drafts the update and waits for your approval.' },
+  { title: 'Ship and sync', desc: 'Your agent automatically drafts updates for your new work, doing what it can and giving you clear instructions when it needs your input.' },
   { title: 'Scale on your terms', desc: 'Start with our managed hosting, or eject to a local environment with your own AI keys whenever you\'re ready.' },
 ];
 

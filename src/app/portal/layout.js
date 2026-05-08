@@ -2,16 +2,9 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import LogoMark from '@/components/LogoMark';
 
-function LogoMark() {
-  return (
-    <svg width="24" height="24" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="4" y="8" width="22" height="22" rx="7" fill="#4f7df5" />
-      <rect x="14" y="4" width="22" height="22" rx="7" fill="#f97316" opacity=".85" />
-      <text x="24" y="22" textAnchor="middle" fontFamily="Outfit, Inter, sans-serif" fontWeight="800" fontSize="16" fill="#fff">j</text>
-    </svg>
-  );
-}
+
 
 const NAV_ITEMS = [
   { label: 'Overview', href: '/portal', icon: '🏠' },
