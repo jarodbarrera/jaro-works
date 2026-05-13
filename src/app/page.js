@@ -254,9 +254,9 @@ function Footer() {
   return (
     <footer className="footer">
       <div className="container footer__inner">
-        <p className="footer__copy">© {new Date().getFullYear()} jaro.works · A Crossroads product</p>
+        <p className="footer__copy">© {new Date().getFullYear()} jaro.works</p>
         <div className="footer__links">
-          <a className="footer__link" href="mailto:hello@jaro.works">Contact</a>
+          <a className="footer__link" href="mailto:info@jaro.works">Contact</a>
         </div>
       </div>
     </footer>
